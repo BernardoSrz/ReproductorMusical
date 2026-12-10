@@ -1,0 +1,8 @@
+# Normaliza los saltos de línea entre integrantes (evita diffs enormes por CRLF/LF)
+* text=auto
+*.sln text eol=crlf
+*.cs text diff=csharp
+*.csproj text
+*.md text
+*.png binary
+*.jpg binary
